@@ -1,0 +1,6 @@
+{
+  "name": "বিশুদ্ধ বাজার - Bishuddho Bazar",
+  "description": "একটি প্রিমিয়াম অর্গানিক কসমেটিকস ও কম্বো অফার ই-কমার্স স্টোর",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
